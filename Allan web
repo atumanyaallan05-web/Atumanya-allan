@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Atumanya Allan - Graphics Designer, Creative Thinker and Digital Enthusiast from Uganda.">
+<meta name="author" content="Atumanya Allan">
+<meta name="keywords" content="Atumanya Allan, Allan Atumanya, Graphics Designer Uganda">
+
+<title>Atumanya Allan | Official Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: silver;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: silver;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #080808, #202020);
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    letter-spacing: 4px;
+    color: #ddd;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    margin: 15px 0 25px;
+}
+
+.btn {
+    padding: 12px 28px;
+    border: 1px solid silver;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: silver;
+    color: black;
+}
+
+section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: silver;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    max-width: 750px;
+    margin: auto;
+    color: #bbb;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skills span {
+    border: 1px solid #555;
+    padding: 12px 20px;
+    color: silver;
+}
+
+.contact {
+    background: #111;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    border-top: 1px solid #333;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AA.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>ATUMANYA ALLAN</h1>
+    <p>Creativity. Technology. Vision.</p>
+    <a href="#about" class="btn">DISCOVER MORE</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Welcome to my official personal website.
+        My name is Atumanya Allan, a creative individual
+        passionate about graphic design, technology,
+        innovation and digital creativity.
+
+        I believe in transforming ideas into meaningful
+        visual experiences and continuously developing
+        my skills through learning and creativity.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Interests & Skills</h2>
+    <div class="skills">
+        <span>Graphic Design</span>
+        <span>Digital Creativity</span>
+        <span>Technology</span>
+        <span>Innovation</span>
+        <span>Internet Research</span>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Get In Touch</h2>
+    <p>
+        For professional enquiries and collaborations,
+        you can reach me through email.
+    </p>
+    <br>
+    <a href="mailto:atumanyaallan05@gmail.com" class="btn">
+        CONTACT ME
+    </a>
+</section>
+
+<footer>
+    &copy; 2026 Atumanya Allan. All Rights Reserved.
+</footer>
+
+</body>
+</html>
